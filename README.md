@@ -103,14 +103,17 @@ Smart_City_AI/
 
 ## ⚙️ Installation & Setup
 
+
+
 ### 1️⃣ Clone this repository
 ```bash
-git clone https://github.com/yourusername/Smart-City-AI.git
-cd Smart-City-AI
+git clone https://github.com/adityasawarkar12/smart-city-ai-system.git
+cd smart-city-ai-system
+
 
 2️⃣ Create virtual environment
 python -m venv env
-env\Scripts\activate    # Windows
+env\Scripts\activate   
 
 3️⃣ Install dependencies
 pip install -r requirements.txt
