@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environments
+env/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Data & Artifacts
+data/
+artifacts/
+cache/
+*.csv
+*.xlsx
+*.json
+
+# Model Weights
+*.pt
+*.h5
+*.pb
+
+# OS files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,446 @@
+(base) PS C:\smart_city_ai> python -m venv env
+>>
+(base) PS C:\smart_city_ai> 
+(base) PS C:\smart_city_ai> env\Scripts\Activate.ps1
+>>
+(env) (base) PS C:\smart_city_ai> pip install --upgrade pip
+>> pip install -r requirements.txt
+>>
+Requirement already satisfied: pip in c:\smart_city_ai\env\lib\site-packages (25.1.1)
+Collecting pip
+  Downloading pip-25.3-py3-none-any.whl.metadata (4.7 kB)
+Downloading pip-25.3-py3-none-any.whl (1.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 3.7 MB/s eta 0:00:00
+
+[notice] A new release of pip is available: 25.1.1 -> 25.3      
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ERROR: To modify pip, please run the following command:
+C:\smart_city_ai\env\Scripts\python.exe -m pip install --upgrade pip
+Collecting fastapi (from -r requirements.txt (line 1))
+  Downloading fastapi-0.121.2-py3-none-any.whl.metadata (28 kB)
+Collecting uvicorn (from -r requirements.txt (line 2))
+  Using cached uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting pydantic (from -r requirements.txt (line 3))
+  Downloading pydantic-2.12.4-py3-none-any.whl.metadata (89 kB)
+Collecting numpy (from -r requirements.txt (line 4))
+  Using cached numpy-2.3.4-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting pandas (from -r requirements.txt (line 5))
+  Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting scikit-learn (from -r requirements.txt (line 6))
+  Using cached scikit_learn-1.7.2-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting joblib (from -r requirements.txt (line 7))
+  Using cached joblib-1.5.2-py3-none-any.whl.metadata (5.6 kB)
+Collecting matplotlib (from -r requirements.txt (line 8))
+  Using cached matplotlib-3.10.7-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting seaborn (from -r requirements.txt (line 9))
+  Using cached seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting networkx (from -r requirements.txt (line 10))
+  Using cached networkx-3.5-py3-none-any.whl.metadata (6.3 kB)
+Collecting osmnx (from -r requirements.txt (line 11))
+  Downloading osmnx-2.0.6-py3-none-any.whl.metadata (4.9 kB)
+Collecting geopy (from -r requirements.txt (line 12))
+  Downloading geopy-2.4.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting shapely (from -r requirements.txt (line 13))
+  Downloading shapely-2.1.2-cp313-cp313-win_amd64.whl.metadata (7.1 kB)
+Collecting fiona (from -r requirements.txt (line 14))
+  Downloading fiona-1.10.1-cp313-cp313-win_amd64.whl.metadata (58 kB)
+Collecting rtree (from -r requirements.txt (line 15))
+  Downloading rtree-1.4.1-py3-none-win_amd64.whl.metadata (2.2 kB)
+Collecting torch (from -r requirements.txt (line 16))
+  Downloading torch-2.9.1-cp313-cp313-win_amd64.whl.metadata (30 kB)
+Collecting torchvision (from -r requirements.txt (line 17))
+  Downloading torchvision-0.24.1-cp313-cp313-win_amd64.whl.metadata (5.9 kB)
+Collecting torchaudio (from -r requirements.txt (line 18))
+  Downloading torchaudio-2.9.1-cp313-cp313-win_amd64.whl.metadata (6.9 kB)
+Collecting ultralytics (from -r requirements.txt (line 19))
+  Downloading ultralytics-8.3.228-py3-none-any.whl.metadata (37 kB)
+Collecting streamlit (from -r requirements.txt (line 20))
+  Using cached streamlit-1.51.0-py3-none-any.whl.metadata (9.5 kB)
+Collecting folium (from -r requirements.txt (line 21))
+  Downloading folium-0.20.0-py2.py3-none-any.whl.metadata (4.2 kB)
+Collecting requests (from -r requirements.txt (line 22))
+  Using cached requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting python-multipart (from -r requirements.txt (line 23))
+  Using cached python_multipart-0.0.20-py3-none-any.whl.metadata (1.8 kB)
+Collecting opencv-python (from -r requirements.txt (line 24))
+  Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata (19 kB)
+Collecting tqdm (from -r requirements.txt (line 25))
+  Using cached tqdm-4.67.1-py3-none-any.whl.metadata (57 kB)
+Collecting starlette<0.50.0,>=0.40.0 (from fastapi->-r requirements.txt (line 1))
+  Using cached starlette-0.49.3-py3-none-any.whl.metadata (6.4 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi->-r requirements.txt (line 1))
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi->-r requirements.txt (line 1))
+  Downloading annotated_doc-0.0.4-py3-none-any.whl.metadata (6.6 kB)
+Collecting annotated-types>=0.6.0 (from pydantic->-r requirements.txt (line 3))
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic->-r requirements.txt (line 3))
+  Downloading pydantic_core-2.41.5-cp313-cp313-win_amd64.whl.metadata (7.4 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic->-r requirements.txt (line 3))
+  Using cached typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting anyio<5,>=3.6.2 (from starlette<0.50.0,>=0.40.0->fastapi->-r requirements.txt (line 1))
+  Using cached anyio-4.11.0-py3-none-any.whl.metadata (4.1 kB)
+Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette<0.50.0,>=0.40.0->fastapi->-r requirements.txt (line 1))
+  Using cached idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting sniffio>=1.1 (from anyio<5,>=3.6.2->starlette<0.50.0,>=0.40.0->fastapi->-r requirements.txt (line 1))
+  Using cached sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting click>=7.0 (from uvicorn->-r requirements.txt (line 2))
+  Using cached click-8.3.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn->-r requirements.txt (line 2))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting python-dateutil>=2.8.2 (from pandas->-r requirements.txt (line 5))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas->-r requirements.txt (line 5))
+  Using cached pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas->-r requirements.txt (line 5))
+  Using cached tzdata-2025.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting scipy>=1.8.0 (from scikit-learn->-r requirements.txt (line 6))
+  Using cached scipy-1.16.3-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting threadpoolctl>=3.1.0 (from scikit-learn->-r requirements.txt (line 6))
+  Using cached threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+Collecting contourpy>=1.0.1 (from matplotlib->-r requirements.txt (line 8))
+  Using cached contourpy-1.3.3-cp313-cp313-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib->-r requirements.txt (line 8))
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib->-r requirements.txt (line 8))
+  Using cached fonttools-4.60.1-cp313-cp313-win_amd64.whl.metadata (114 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->-r requirements.txt (line 8))
+  Using cached kiwisolver-1.4.9-cp313-cp313-win_amd64.whl.metadata (6.4 kB)
+Collecting packaging>=20.0 (from matplotlib->-r requirements.txt (line 8))
+  Using cached packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pillow>=8 (from matplotlib->-r requirements.txt (line 8))
+  Using cached pillow-12.0.0-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Collecting pyparsing>=3 (from matplotlib->-r requirements.txt (line 8))
+  Using cached pyparsing-3.2.5-py3-none-any.whl.metadata (5.0 kB)
+Collecting geopandas>=1.0.1 (from osmnx->-r requirements.txt (line 11))
+  Downloading geopandas-1.1.1-py3-none-any.whl.metadata (2.3 kB)
+Collecting geographiclib<3,>=1.52 (from geopy->-r requirements.txt (line 12))
+  Downloading geographiclib-2.1-py3-none-any.whl.metadata (1.6 kB)
+Collecting attrs>=19.2.0 (from fiona->-r requirements.txt (line 14))
+  Using cached attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting certifi (from fiona->-r requirements.txt (line 14))
+  Downloading certifi-2025.11.12-py3-none-any.whl.metadata (2.5 kB)
+Collecting click-plugins>=1.0 (from fiona->-r requirements.txt (line 14))
+  Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl.metadata (6.5 kB)
+Collecting cligj>=0.5 (from fiona->-r requirements.txt (line 14))
+  Downloading cligj-0.7.2-py3-none-any.whl.metadata (5.0 kB)
+Collecting colorama (from click>=7.0->uvicorn->-r requirements.txt (line 2))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting filelock (from torch->-r requirements.txt (line 16))
+  Using cached filelock-3.20.0-py3-none-any.whl.metadata (2.1 kB)
+Collecting sympy>=1.13.3 (from torch->-r requirements.txt (line 16))
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting jinja2 (from torch->-r requirements.txt (line 16))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch->-r requirements.txt (line 16))
+  Using cached fsspec-2025.10.0-py3-none-any.whl.metadata (10 kB)
+Collecting setuptools (from torch->-r requirements.txt (line 16))
+  Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting pyyaml>=5.3.1 (from ultralytics->-r requirements.txt (line 19))
+  Using cached pyyaml-6.0.3-cp313-cp313-win_amd64.whl.metadata (2.4 kB)
+Collecting psutil (from ultralytics->-r requirements.txt (line 19))
+  Using cached psutil-7.1.3-cp37-abi3-win_amd64.whl.metadata (23 kB)
+Collecting polars (from ultralytics->-r requirements.txt (line 19))
+  Downloading polars-1.35.2-py3-none-any.whl.metadata (10 kB)
+Collecting ultralytics-thop>=2.0.18 (from ultralytics->-r requirements.txt (line 19))
+  Downloading ultralytics_thop-2.0.18-py3-none-any.whl.metadata (14 kB)
+Collecting altair!=5.4.0,!=5.4.1,<6,>=4.0 (from streamlit->-r requirements.txt (line 20))
+  Using cached altair-5.5.0-py3-none-any.whl.metadata (11 kB)
+Collecting blinker<2,>=1.5.0 (from streamlit->-r requirements.txt (line 20))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting cachetools<7,>=4.0 (from streamlit->-r requirements.txt (line 20))
+  Downloading cachetools-6.2.2-py3-none-any.whl.metadata (5.6 kB)
+Collecting protobuf<7,>=3.20 (from streamlit->-r requirements.txt (line 20))
+  Downloading protobuf-6.33.1-cp310-abi3-win_amd64.whl.metadata (593 bytes)
+Collecting pyarrow<22,>=7.0 (from streamlit->-r requirements.txt (line 20))
+  Using cached pyarrow-21.0.0-cp313-cp313-win_amd64.whl.metadata (3.4 kB)
+Collecting tenacity<10,>=8.1.0 (from streamlit->-r requirements.txt (line 20))
+  Using cached tenacity-9.1.2-py3-none-any.whl.metadata (1.2 kB)
+Collecting toml<2,>=0.10.1 (from streamlit->-r requirements.txt (line 20))
+  Using cached toml-0.10.2-py2.py3-none-any.whl.metadata (7.1 kB)
+Collecting watchdog<7,>=2.1.5 (from streamlit->-r requirements.txt (line 20))
+  Using cached watchdog-6.0.0-py3-none-win_amd64.whl.metadata (44 kB)
+Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit->-r requirements.txt (line 20))
+  Using cached gitpython-3.1.45-py3-none-any.whl.metadata (13 kB)
+Collecting pydeck<1,>=0.8.0b4 (from streamlit->-r requirements.txt (line 20))
+  Using cached pydeck-0.9.1-py2.py3-none-any.whl.metadata (4.1 kB)
+Collecting tornado!=6.5.0,<7,>=6.0.3 (from streamlit->-r requirements.txt (line 20))
+  Using cached tornado-6.5.2-cp39-abi3-win_amd64.whl.metadata (2.9 kB)
+Collecting charset_normalizer<4,>=2 (from requests->-r requirements.txt (line 22))
+  Using cached charset_normalizer-3.4.4-cp313-cp313-win_amd64.whl.metadata (38 kB)
+Collecting urllib3<3,>=1.21.1 (from requests->-r requirements.txt (line 22))
+  Using cached urllib3-2.5.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit->-r requirements.txt (line 20))
+  Using cached jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting narwhals>=1.14.2 (from altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit->-r requirements.txt (line 20))
+  Downloading narwhals-2.11.0-py3-none-any.whl.metadata (11 kB)
+Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.19,<4,>=3.0.7->streamlit->-r requirements.txt (line 20))
+  Using cached gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit->-r requirements.txt (line 20))
+  Using cached smmap-5.0.2-py3-none-any.whl.metadata (4.3 kB)
+Collecting branca>=0.6.0 (from folium->-r requirements.txt (line 21))
+  Downloading branca-0.8.2-py3-none-any.whl.metadata (1.7 kB)
+Collecting xyzservices (from folium->-r requirements.txt (line 21))
+  Downloading xyzservices-2025.10.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting numpy (from -r requirements.txt (line 4))
+  Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting pyogrio>=0.7.2 (from geopandas>=1.0.1->osmnx->-r requirements.txt (line 11))
+  Downloading pyogrio-0.11.1-cp313-cp313-win_amd64.whl.metadata (5.4 kB)
+Collecting pyproj>=3.5.0 (from geopandas>=1.0.1->osmnx->-r requirements.txt (line 11))
+  Downloading pyproj-3.7.2-cp313-cp313-win_amd64.whl.metadata (31 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch->-r requirements.txt (line 16))
+  Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit->-r requirements.txt (line 20))
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit->-r requirements.txt (line 20))
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.7.1 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit->-r requirements.txt (line 20))
+  Using cached rpds_py-0.28.0-cp313-cp313-win_amd64.whl.metadata (4.2 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas->-r requirements.txt (line 5))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch->-r requirements.txt (line 16))
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting polars-runtime-32==1.35.2 (from polars->ultralytics->-r requirements.txt (line 19))
+  Downloading polars_runtime_32-1.35.2-cp39-abi3-win_amd64.whl.metadata (1.5 kB)
+Downloading fastapi-0.121.2-py3-none-any.whl (109 kB)
+Downloading pydantic-2.12.4-py3-none-any.whl (463 kB)
+Downloading pydantic_core-2.41.5-cp313-cp313-win_amd64.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 4.7 MB/s eta 0:00:00
+Using cached starlette-0.49.3-py3-none-any.whl (74 kB)
+Using cached anyio-4.11.0-py3-none-any.whl (109 kB)
+Using cached uvicorn-0.38.0-py3-none-any.whl (68 kB)
+Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl (11.0 MB)
+Using cached scikit_learn-1.7.2-cp313-cp313-win_amd64.whl (8.7 MB)
+Using cached joblib-1.5.2-py3-none-any.whl (308 kB)
+Using cached matplotlib-3.10.7-cp313-cp313-win_amd64.whl (8.1 MB)
+Using cached seaborn-0.13.2-py3-none-any.whl (294 kB)
+Using cached networkx-3.5-py3-none-any.whl (2.0 MB)
+Downloading osmnx-2.0.6-py3-none-any.whl (101 kB)
+Downloading geopy-2.4.1-py3-none-any.whl (125 kB)
+Downloading geographiclib-2.1-py3-none-any.whl (40 kB)
+Downloading shapely-2.1.2-cp313-cp313-win_amd64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 4.7 MB/s eta 0:00:00
+Downloading fiona-1.10.1-cp313-cp313-win_amd64.whl (24.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.5/24.5 MB 3.3 MB/s eta 0:00:00
+Using cached click-8.3.0-py3-none-any.whl (107 kB)
+Downloading rtree-1.4.1-py3-none-win_amd64.whl (389 kB)
+Downloading torch-2.9.1-cp313-cp313-win_amd64.whl (110.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 110.9/110.9 MB 3.8 MB/s eta 0:00:00
+Downloading torchvision-0.24.1-cp313-cp313-win_amd64.whl (4.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 4.1 MB/s eta 0:00:00
+Downloading torchaudio-2.9.1-cp313-cp313-win_amd64.whl (665 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 665.3/665.3 kB 5.7 MB/s eta 0:00:00
+Downloading ultralytics-8.3.228-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 3.9 MB/s eta 0:00:00
+Using cached streamlit-1.51.0-py3-none-any.whl (10.2 MB)
+Using cached requests-2.32.5-py3-none-any.whl (64 kB)
+Using cached altair-5.5.0-py3-none-any.whl (731 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading cachetools-6.2.2-py3-none-any.whl (11 kB)
+Using cached charset_normalizer-3.4.4-cp313-cp313-win_amd64.whl (107 kB)
+Using cached gitpython-3.1.45-py3-none-any.whl (208 kB)
+Using cached gitdb-4.0.12-py3-none-any.whl (62 kB)
+Using cached idna-3.11-py3-none-any.whl (71 kB)
+Using cached packaging-25.0-py3-none-any.whl (66 kB)
+Using cached pillow-12.0.0-cp313-cp313-win_amd64.whl (7.0 MB)
+Downloading protobuf-6.33.1-cp310-abi3-win_amd64.whl (436 kB)
+Using cached pyarrow-21.0.0-cp313-cp313-win_amd64.whl (26.1 MB)
+Using cached pydeck-0.9.1-py2.py3-none-any.whl (6.9 MB)
+Using cached smmap-5.0.2-py3-none-any.whl (24 kB)
+Using cached tenacity-9.1.2-py3-none-any.whl (28 kB)
+Using cached toml-0.10.2-py2.py3-none-any.whl (16 kB)
+Using cached tornado-6.5.2-cp39-abi3-win_amd64.whl (445 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached urllib3-2.5.0-py3-none-any.whl (129 kB)
+Using cached watchdog-6.0.0-py3-none-win_amd64.whl (79 kB)
+Downloading folium-0.20.0-py2.py3-none-any.whl (113 kB)
+Using cached python_multipart-0.0.20-py3-none-any.whl (24 kB)
+Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl (39.0 MB)
+Using cached numpy-2.2.6-cp313-cp313-win_amd64.whl (12.6 MB)
+Using cached tqdm-4.67.1-py3-none-any.whl (78 kB)
+Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Using cached annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Using cached attrs-25.4.0-py3-none-any.whl (67 kB)
+Downloading branca-0.8.2-py3-none-any.whl (26 kB)
+Downloading certifi-2025.11.12-py3-none-any.whl (159 kB)
+Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl (11 kB)
+Downloading cligj-0.7.2-py3-none-any.whl (7.1 kB)
+Using cached contourpy-1.3.3-cp313-cp313-win_amd64.whl (226 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.60.1-cp313-cp313-win_amd64.whl (2.3 MB)
+Using cached fsspec-2025.10.0-py3-none-any.whl (200 kB)
+Downloading geopandas-1.1.1-py3-none-any.whl (338 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached jsonschema-4.25.1-py3-none-any.whl (90 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Using cached kiwisolver-1.4.9-cp313-cp313-win_amd64.whl (73 kB)
+Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Downloading narwhals-2.11.0-py3-none-any.whl (423 kB)
+Downloading pyogrio-0.11.1-cp313-cp313-win_amd64.whl (19.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.2/19.2 MB 3.8 MB/s eta 0:00:00
+Using cached pyparsing-3.2.5-py3-none-any.whl (113 kB)
+Downloading pyproj-3.7.2-cp313-cp313-win_amd64.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 2.0 MB/s eta 0:00:00
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Using cached pyyaml-6.0.3-cp313-cp313-win_amd64.whl (154 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Using cached rpds_py-0.28.0-cp313-cp313-win_amd64.whl (227 kB)
+Using cached scipy-1.16.3-cp313-cp313-win_amd64.whl (38.5 MB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached sniffio-1.3.1-py3-none-any.whl (10 kB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Using cached typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Using cached tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+Downloading ultralytics_thop-2.0.18-py3-none-any.whl (28 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached filelock-3.20.0-py3-none-any.whl (16 kB)
+Downloading polars-1.35.2-py3-none-any.whl (783 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 783.6/783.6 kB 6.3 MB/s eta 0:00:00
+Downloading polars_runtime_32-1.35.2-cp39-abi3-win_amd64.whl (41.3 MB)
+Using cached psutil-7.1.3-cp37-abi3-win_amd64.whl (247 kB)
+Downloading xyzservices-2025.10.0-py3-none-any.whl (92 kB)
+Installing collected packages: pytz, mpmath, xyzservices, watchdog, urllib3, tzdata, typing-extensions, tornado, toml, threadpoolctl, tenacity, sympy, sniffio, smmap, six, setuptools, rtree, rpds-py, pyyaml, python-multipart, pyparsing, pyarrow, psutil, protobuf, polars-runtime-32, pillow, packaging, numpy, networkx, narwhals, MarkupSafe, kiwisolver, joblib, idna, h11, geographiclib, fsspec, fonttools, filelock, cycler, colorama, charset_normalizer, certifi, cachetools, blinker, attrs, annotated-types, annotated-doc, typing-inspection, tqdm, shapely, scipy, requests, referencing, python-dateutil, pyproj, pyogrio, pydantic-core, polars, opencv-python, jinja2, gitdb, geopy, contourpy, click, anyio, uvicorn, torch, starlette, scikit-learn, pydeck, pydantic, pandas, matplotlib, jsonschema-specifications, gitpython, cligj, click-plugins, branca, ultralyticsSuccessfully installed MarkupSafe-3.0.3 altair-5.5.0 annotated-doc-0.0.4 annotated-types-0.7.0 anyio-4.11.0 attrs-25.4.0 blinker-1.9.0 branca-0.8.2 cachetools-6.2.2 certifi-2025.11.12 charset_normalizer-3.4.4 click-8.3.0 click-plugins-1.1.1.2 cligj-0.7.2 colorama-0.4.6 contourpy-1.3.3 cycler-0.12.1 fastapi-0.121.2 filelock-3.20.0 fiona-1.10.1 folium-0.20.0 fonttools-4.60.1 fsspec-2025.10.0 geographiclib-2.1 geopandas-1.1.1 geopy-2.4.1 gitdb-4.0.12 gitpython-3.1.45 h11-0.16.0 idna-3.11 jinja2-3.1.6 joblib-1.5.2 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 kiwisolver-1.4.9 matplotlib-3.10.7 mpmath-1.3.0 narwhals-2.11.0 networkx-3.5 numpy-2.2.6 opencv-python-4.12.0.88 osmnx-2.0.6 packaging-25.0 pandas-2.3.3 pillow-12.0.0 polars-1.35.2 polars-runtime-32-1.35.2 protobuf-6.33.1 psutil-7.1.3 pyarrow-21.0.0 pydantic-2.12.4 pydantic-core-2.41.5 pydeck-0.9.1 pyogrio-0.11.1 pyparsing-3.2.5 pyproj-3.7.2 python-dateutil-2.9.0.post0 python-multipart-0.0.20 pytz-2025.2 pyyaml-6.0.3 referencing-0.37.0 requests-2.32.5 rpds-py-0.28.0 rtree-1.4.1 scikit-learn-1.7.2 scipy-1.16.3 seaborn-0.13.2 setuptools-80.9.0 shapely-2.1.2 six-1.17.0 smmap-5.0.2 sniffio-1.3.1 starlette-0.49.3 streamlit-1.51.0 sympy-1.14.0 tenacity-9.1.2 threadpoolctl-3.6.0 toml-0.10.2 torch-2.9.1 torchaudio-2.9.1 torch
+
+[notice] A new release of pip is available: 25.1.1 -> 25.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(env) (base) PS C:\smart_city_ai> python data.py
+[notice] A new release of pip is available: 25.1.1 -> 25.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(env) (base) PS C:\smart_city_ai> python data.py
+(env) (base) PS C:\smart_city_ai> python data.py
+C:\smart_city_ai\env\Scripts\python.exe: can't open file 'C:\\smart_city_ai\\data.py': [Errno 2] No such file or directory
+(env) (base) PS C:\smart_city_ai> python data/data.py
+(env) (base) PS C:\smart_city_ai> python data/data.py
+Traceback (most recent call last):
+  File "C:\smart_city_ai\data\data.py", line 3, in <module>
+    G = ox.graph_from_file("india-251114.osm.pbf", network_type="drive")
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'osmnx' has no attribute 'graph_from_file'. Did you mean: 'graph_from_xml'?
+(env) (base) PS C:\smart_city_ai> python data/data.py
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "C:\smart_city_ai\data\data.py", line 3, in <module>
+    G = ox.graph_from_place("Mumbai, India", network_type="drive")
+        ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'osmnx' has no attribute 'graph_from_file'. Did you mean: 'graph_from_xml'?
+AttributeError: module 'osmnx' has no attribute 'graph_from_file'. Did you mean: 'graph_from_xml'?
+(env) (base) PS C:\smart_city_ai> python data/data.py
+>>
+(env) (base) PS C:\smart_city_ai> 
+(env) (base) PS C:\smart_city_ai> python data/data.py
+Downloading road network...
+2025-11-15 21:52:45 Retrieved response from cache file 'cache\\c81d086d319d580713a2f0957bfc2d8668639a41.json'
+2025-11-15 21:52:45 Created GeoDataFrame with 1 rows from 1 queries
+2025-11-15 21:52:45 Constructed place geometry polygon(s) to query Overpass
+2025-11-15 21:52:45 Projected GeoDataFrame to 'EPSG:32643 / WGS 84 / UTM zone 43N'
+2025-11-15 21:52:46 Projected GeoDataFrame to 'EPSG:4326 / WGS 84'
+2025-11-15 21:52:46 Projected GeoDataFrame to 'EPSG:32643 / WGS 84 / UTM zone 43N'
+2025-11-15 21:52:46 Projected GeoDataFrame to 'EPSG:4326 / WGS 84'
+2025-11-15 21:52:46 Requesting data from API in 1 request(s)
+2025-11-15 21:52:46 Retrieved response from cache file 'cache\\6015aedb4071cc85a50c90868ef80e95a2843604.json'
+2025-11-15 21:52:46 Retrieved all data from API in 1 request(s)
+2025-11-15 21:52:46 Creating graph from 94,494 OSM nodes and 21,704 OSM ways...
+2025-11-15 21:52:48 Created graph with 94,494 nodes and 171,296 edges
+2025-11-15 21:52:49 Added length attributes to graph edges
+2025-11-15 21:52:49 Identifying all nodes that lie outside the polygon...
+2025-11-15 21:52:51 Created nodes GeoDataFrame from graph
+2025-11-15 21:52:51 Built r-tree spatial index for 94,494 geometries
+2025-11-15 21:52:51 Accelerating r-tree with 11 quadrats
+2025-11-15 21:52:51 Identified 93,691 geometries inside polygon
+2025-11-15 21:52:53 Removed 803 nodes outside polygon
+2025-11-15 21:52:53 Truncated graph by polygon
+2025-11-15 21:52:58 Got largest weakly connected component (90,511 of 93,691 total nodes)
+2025-11-15 21:52:58 Begin topologically simplifying the graph...
+2025-11-15 21:53:00 Identified 25,784 edge endpoints
+2025-11-15 21:53:11 Simplified graph: 90,511 to 25,784 nodes, 163,775 to 58,905 edges
+2025-11-15 21:53:11 Identifying all nodes that lie outside the polygon...
+2025-11-15 21:53:11 Created nodes GeoDataFrame from graph
+2025-11-15 21:53:11 Built r-tree spatial index for 25,784 geometries
+2025-11-15 21:53:11 Accelerating r-tree with 13 quadrats
+2025-11-15 21:53:12 Identified 25,430 geometries inside polygon
+2025-11-15 21:53:14 Got largest weakly connected component (25,423 of 25,430 total nodes)
+2025-11-15 21:53:15 Counted undirected street segments incident on each node
+2025-11-15 21:53:15 graph_from_polygon returned graph with 25,423 nodes and 58,134 edges
+2025-11-15 21:53:15 graph_from_place returned graph with 25,423 nodes and 58,134 edges
+2025-11-15 21:53:25 Saved graph as GraphML file at 'mumbai_graph.graphml'
+DONE: mumbai_graph.graphml created!
+(env) (base) PS C:\smart_city_ai> uvicorn backend.main:app --reload
+>> v) (base) PS C:\smart_city_ai>
+INFO:     Will watch for changes in these directories: ['C:\\smart_city_ai']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [9256] using StatReload
+INFO:     Started server process [3424]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:63845 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63845 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63845 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63845 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63936 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63936 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64534 - "POST /air/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64534 - "POST /air/predict HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3424]
+INFO:     Stopping reloader process [9256]
+(env) (base) PS C:\smart_city_ai>
+
+
+
+
+
+
+(base) PS C:\smart_city_ai> & C:\smart_city_ai\env\Scripts\Activate.ps1
+(env) (base) PS C:\smart_city_ai> deactivate
+(base) PS C:\smart_city_ai> cd frontend
+(base) PS C:\smart_city_ai\frontend> where node
+>> where npm
+>> where npx
+(base) PS C:\smart_city_ai\frontend> Get-ChildItem "C:\Program Files\nodejs" | Select Name
+>>
+
+Name
+----
+node_modules     
+corepack
+corepack.cmd     
+install_tools.bat
+node.exe
+nodevars.bat     
+npm
+npm.cmd
+npm.ps1
+npx
+npx.cmd
+npx.ps1
+
+
+(base) PS C:\smart_city_ai\frontend> Get-ChildItem "C:\Program Files\nodejs" | Select Name
+>>
+
+Name
+----
+node_modules
+corepack
+corepack.cmd
+install_tools.bat
+node.exe
+nodevars.bat
+npm
+npm.cmd
+npm.ps1
+npx
+npx.cmd
+npx.ps1
+
+
+(base) PS C:\smart_city_ai\frontend> where node
+>> where npm
+>> where npx
+>>
