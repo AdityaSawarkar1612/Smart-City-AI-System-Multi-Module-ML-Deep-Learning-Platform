@@ -1,316 +1,376 @@
-# 🏙️ SMART CITY AI SYSTEM  
-### *Integrated Multi-Module Artificial Intelligence Platform*
+🏙️ SMART CITY AI SYSTEM
 
----
+Integrated Multi-Module Artificial Intelligence Platform (Updated 2025)
+📄 1. Introduction
 
-## 📄 **1. Introduction**
+Urban environments are becoming increasingly complex, demanding intelligent systems that can automate monitoring, prediction, routing, and anomaly detection.
+The Smart City AI System is a fully integrated AI-powered platform that solves four major city-level problems:
 
-Rapid urbanization has created an urgent need for intelligent systems that can help manage the increasing complexities of modern cities. The “Smart City AI System” is an end-to-end Artificial Intelligence–powered platform designed to solve four major city-level challenges:
+🌫 Air Quality Prediction (AutoML using CatBoost)
 
-1. **Air Quality Prediction**  
-2. **Traffic Flow Forecasting**  
-3. **Smart GPS Routing**  
-4. **CCTV Object & Anomaly Detection**
+🚗 Traffic Flow Forecasting (LSTM + Transformer Auto-Selection)
 
-This project integrates multiple machine learning and deep learning models into a unified **FastAPI backend** and a highly interactive **Streamlit dashboard**, creating a real, functional smart-city simulation.
+🗺 Smart GPS Routing (OSMnx + Dijkstra)
 
----
+📹 CCTV Object Detection (YOLOv8)
 
-## 🎯 **2. Objectives**
+The system combines Machine Learning, Deep Learning, Geospatial, and Computer Vision models into a single platform using:
 
-The main objectives of the Smart City AI project include:
+FastAPI backend
 
-- Predicting air quality using real-time sensor inputs  
-- Predicting vehicle traffic density using LSTM  
-- Finding shortest routes using geospatial graph algorithms  
-- Detecting anomalies and tracking objects using YOLOv8  
-- Providing a central dashboard to city authorities to monitor conditions  
+Streamlit frontend
 
----
+Modular ML/DL pipeline
 
-## 🧠 **3. System Overview**
+Geospatial OSM routing
 
-### High-Level Architecture
+YOLO-based object detection
 
-User
-↓
-Streamlit Frontend
-↓
-FastAPI Backend
-↓
-ML/DL Models + OSM Routing + YOLO Detector
-↓
+It is a complete, production-like Smart City simulation.
+
+🎯 2. Objectives
+
+The key objectives of the Smart City AI System are:
+
+Predict environmental air quality using a robust AutoML-based model
+
+Predict traffic density using advanced sequence models
+
+Provide optimized routing using geospatial shortest-path algorithms
+
+Detect objects/anomalies from CCTV frames
+
+Centralize city monitoring into a single dashboard
+
+Demonstrate a scalable end-to-end AI architecture
+
+🧠 3. System Overview
+🔷 High-Level Architecture Flow
+User  
+↓  
+Streamlit Frontend  
+↓  
+FastAPI Backend  
+↓  
+ML/DL Models + OSM Routing Engine + YOLO Detector  
+↓  
 Predictions / Results
 
-yaml
-Copy code
+🔷 Module Overview
+Module	Final Model / Algorithm	Purpose
+Air Quality	CatBoost (AutoML best)	Predict AQI / Benzene concentration
+Traffic Flow	Transformer (Auto-selected)	Predict vehicle count
+Smart Routing	Dijkstra + OSMnx	Compute shortest path
+CCTV Detection	YOLOv8n	Detect objects in CCTV frames
+💾 4. Technologies Used
+✔ Programming
 
-### Modules
+Python 3.10+
 
-| Module | Algorithm/Model | Purpose |
-|--------|----------------|---------|
-| Air Quality | ML Regression (Random Forest/Linear Regression) | Predict AQI |
-| Traffic Prediction | LSTM | Forecast vehicle count |
-| Smart Routing | Dijkstra + OSMnx | Compute shortest route |
-| CCTV Detection | YOLOv8 | Detect cars, persons, bikes |
+✔ Backend
 
----
+FastAPI
 
-## 💾 **4. Technologies Used**
+Uvicorn
 
-### ✔ Programming Language
-- Python 3.10+
+Pydantic
 
-### ✔ Backend
-- FastAPI  
-- Uvicorn  
-- Pydantic  
+✔ Frontend
 
-### ✔ Frontend
-- Streamlit  
-- HTML Rendering  
-- spaCy Icons / Emoji UI  
+Streamlit
 
-### ✔ Machine Learning
-- Scikit-Learn  
-- TensorFlow/Keras  
-- NumPy, Pandas  
+Custom theming + Layout Components
 
-### ✔ Computer Vision
-- YOLOv8n (Ultralytics)  
-- OpenCV  
+✔ Machine Learning
 
-### ✔ Geospatial Routing
-- OSMnx  
-- NetworkX  
-- OpenStreetMap (Graph data)
+Scikit-Learn
 
----
+XGBoost
 
-## 🧪 **5. Module-Wise Implementation**
+LightGBM
 
----
+CatBoost (Final AQ model)
 
-# 5.1 🌫 **Air Quality Prediction**
+✔ Deep Learning
 
-### 📌 Objective  
-Predict the Air Quality Index (AQI) or Benzene concentration using environmental sensor readings.
+PyTorch
 
-### 📥 Input Features  
-- CO (mg/m³)  
-- NOx (µg/m³)  
-- NO₂ (µg/m³)  
-- Temperature (°C)  
-- Humidity (%)  
-- Absolute Humidity  
+LSTM
 
-### 📤 Output  
-- Predicted AQI  
-- Units: AQI Index
+Transformer Encoder
 
-### 🧠 Model  
-A regression model trained on atmospheric gas sensor data.
+✔ Computer Vision
 
-### 🧮 Equation Simplified  
-AQI = f(CO, NOx, NO2, Temp, Humidity, AH)
+YOLOv8n
 
-markdown
-Copy code
+OpenCV
 
-### ✔ Testing Result  
-Values:  
-CO=2, NOx=3, NO2=2, RH=50, AH=55  
-→ **Predicted AQI ≈ 10.31**
+✔ Geospatial Routing
 
----
+OSMnx
 
-# 5.2 🚗 **Traffic Flow Prediction (LSTM)**
+NetworkX
 
-### 📌 Objective  
-Forecast vehicle flow on the basis of past traffic patterns.
+Geopy
 
-### 📥 Input Features  
-- Current Vehicle Count  
-- Lag 1  
-- Lag 2  
-- Lag 6  
-- Rolling Mean 3  
-- Rolling Mean 6  
-- Hour  
-- Day of Week  
-- Month  
+🧪 5. Module-Wise Implementation
+5.1 🌫 Air Quality Prediction (AutoML Pipeline)
+🎯 Objective
 
-### 🧠 Model  
-- Deep Learning LSTM (Long Short-Term Memory)  
-- Trained on time-series traffic dataset  
+Predict Benzene concentration (C6H6 GT), which is used as an AQI proxy.
 
-### ✔ Backend Output Example  
+📥 Input Features
 
-Input Example:  
-vehicle_count=45
-lag1=43, lag2=40, lag6=35
-roll3=42, roll6=39
-hour=18, day=4, month=3
+CO(GT)
 
-markdown
-Copy code
+NOx(GT)
 
-Output:  
-→ **Predicted Traffic = 44.83 vehicles**
+NO₂(GT)
 
----
+Temperature
 
-# 5.3 🗺 **Smart Routing (Shortest Path System)**
+Relative Humidity
 
-### 📌 Objective  
-Find the shortest route between 2 GPS points using graph algorithms.
+Absolute Humidity
 
-### 📥 Input  
-- Source Latitude & Longitude  
-- Destination Latitude & Longitude  
+🧠 Updated Model Approach
 
-### 🧩 Approach  
-1. City map is downloaded using **OSMnx**  
-2. Graph is converted into **NetworkX**  
-3. **Dijkstra Algorithm** is applied  
+A complete AutoML-style model comparison, testing 10+ algorithms:
 
-### 🧠 Algorithm Used  
-distance = shortest_path(G, source_node, destination_node)
+Linear Regression
 
-yaml
-Copy code
+Ridge & Lasso
 
-### ✔ Test Example  
-Source: 19.076000, 72.877700  
-Destination: 19.235000, 73.130000  
+Decision Tree
 
-Output:  
-→ **Total Distance: 16.05 km**
+Random Forest
 
-### ✔ Debug View  
-Backend returns full list of nodes only in debug mode.
+Gradient Boosting
 
----
+SVR
 
-# 5.4 📹 **CCTV Object Detection (YOLOv8)**
+XGBoost
 
-### 📌 Objective  
-Detect objects like cars, persons, buses, bikes in CCTV frames.
+LightGBM
 
-### 🔧 Model Used  
-- YOLOv8n (Ultralytics)  
-- Trained on COCO dataset  
+CatBoost (final selected model)
 
-### 📥 Input  
-- JPG/PNG CCTV image  
+🔥 Why CatBoost?
 
-### 📤 Outputs  
-- Total objects detected  
-- Class (person/car/motorcycle)  
-- Bounding box coordinates  
-- Confidence scores  
+Handles missing/irregular sensor values
 
-### ✔ Example  
-Uploaded Image: Traffic Junction  
-Detected Objects:  
-- Cars: 5  
-- Persons: 9  
-- Motorcycles: 2  
+Works well with non-linear pollutant behavior
 
----
+Highest R² (~0.94) and lowest RMSE
 
-## 🧰 **6. Backend Design (FastAPI)**
+📤 Output
 
-### Key Features
-- Modular router structure  
-- Async endpoints  
-- Clean error handling  
-- CORS enabled  
+Predicted Benzene concentration → Air Quality Index proxy.
 
-### Backend Folder  
+✔ Example
+
+Input: CO=2, NOx=3, NO2=2, RH=50, AH=55
+Output → Predicted AQI ≈ 10.31
+
+5.2 🚗 Traffic Flow Prediction (LSTM + Transformer Auto-Selection)
+🎯 Objective
+
+Predict traffic volume using time-series patterns.
+
+📥 Input Features
+
+Vehicle Count
+
+Lag Features (lag1, lag2, lag6)
+
+Rolling Mean (3, 6)
+
+Hour
+
+Day of Week
+
+Month
+
+🧠 Updated Model Approach
+
+Two deep learning architectures are trained:
+
+LSTM Model
+
+Transformer Encoder Model
+
+🔥 The system auto-selects the model with lowest RMSE.
+
+📌 Final Selected Model: Transformer
+
+Higher R² (0.993+)
+
+Faster convergence
+
+Better temporal feature learning
+
+✔ Example
+
+Input: (vehicle_count=45, lag1=43, hour=18…)
+Output → Predicted Traffic ≈ 44.83
+
+5.3 🗺 Smart GPS Routing (Dijkstra + OSMnx)
+🎯 Objective
+
+Find the shortest path between two GPS coordinates.
+
+🧠 Process
+
+Download city map via OSMnx
+
+Convert to NetworkX graph
+
+Compute shortest path via Dijkstra
+
+Return:
+
+Distance in KM
+
+Ordered path nodes (for debug mode)
+
+Simplified output for UI
+
+✔ Example
+
+Source: (19.0760, 72.8777)
+Destination: (19.2350, 73.1300)
+→ Distance ≈ 16.05 KM
+
+5.4 📹 CCTV Object Detection (YOLOv8)
+🎯 Objective
+
+Detect and count moving objects (car, person, bike, truck, bus).
+
+🔧 Model
+
+YOLOv8n
+
+Pre-trained on COCO
+
+📤 Output
+
+Total object count
+
+Classes detected
+
+Bounding boxes
+
+Confidence %
+
+✔ Example
+
+Input Image → Junction CCTV frame
+Output:
+
+Cars: 5
+
+Persons: 9
+
+Bikes: 2
+
+🧰 6. Backend Design (FastAPI)
+✔ Highlights
+
+Modular router-based architecture
+
+Async endpoints
+
+Model auto-loading at startup
+
+CORS enabled
+
+Clean exception handling
+
+Backend Structure
 backend/
 │── main.py
 │── routers/
-│ ├── air.py
-│ ├── traffic.py
-│ ├── routing.py
-│ └── anomaly.py
+│   ├── air.py
+│   ├── traffic.py
+│   ├── routing.py
+│   └── anomaly.py
 │── models/
 │── utils/
 
-yaml
-Copy code
+🖥 7. Frontend Design (Streamlit Dashboard)
+✔ Features
 
----
+Sidebar-based navigation
 
-## 🖥 **7. Frontend Design (Streamlit)**
+Clean two-column layouts
 
-### UI Concepts  
-- Clean sidebar navigation  
-- Two-column input layout  
-- Color-coded result boxes  
-- Expanders for debugging  
-- Error-safe backend calls  
+Color-coded outputs
 
-### Dashboard Modules  
-- Home  
-- Air Quality  
-- Traffic Flow  
-- Routing  
-- CCTV YOLO  
+Error-safe backend API calls
 
----
+Image upload handler for YOLO
 
-## 📊 **8. Results & Analysis**
+Modules in UI
 
-### Module | Status
-| Module | Result |
-|--------|--------|
-| Air Quality | ✔ Working |
-| Traffic Prediction | ✔ Working |
-| Routing | ✔ Working with Distance (KM) |
-| CCTV YOLO | ✔ Working with detection table |
+Home
 
----
+Air Quality Prediction
 
-## 🧩 **9. Challenges Faced**
+Traffic Forecasting
 
-- Handling large OSM graph  
-- Fixing Streamlit file upload for YOLO  
-- Correcting CORS & JSON parsing errors  
-- Path nodes too long → solved with debug mode  
-- Matching frontend with backend schema  
+Routing System
 
----
+CCTV YOLO Detector
 
-## 🚀 **10. Future Enhancements**
+📊 8. Results & Validation
+Module	Status	Notes
+Air Quality	✔ Working	CatBoost selected automatically
+Traffic Prediction	✔ Working	Transformer beats LSTM
+Routing	✔ Working	Distance result validated
+CCTV YOLO	✔ Working	High accuracy on vehicles/person detection
+🧩 9. Challenges Faced
 
-- Real-time CCTV live feed YOLO  
-- Cloud deployment (AWS/GCP/Azure)  
-- Drone-based traffic monitoring  
-- Multi-camera tracking  
-- Heatmap visualization for AQI & traffic  
-- Add database (MongoDB/Postgres)  
+Handling large OSM graphs efficiently
 
----
+Fixing CORS issues during API calls
 
-## 🏁 **11. Conclusion**
+Managing large YOLO model weights
 
-The Smart City AI system successfully integrates multiple AI technologies into a unified dashboard. The project demonstrates:
+Matching frontend schema with backend response
 
-- Strong understanding of ML, DL, CV, and Routing  
-- End-to-end production-like architecture  
-- Experience with backend APIs + frontend UI  
-- Ability to deliver real-world solutions  
+Improving ML model generalization
 
-This project is a complete, deployable smart city simulation.
+🚀 10. Future Enhancements
 
----
+Live-stream YOLO inference
 
-## 👤 **12. Author**
+Real-time AQ monitoring via sensors
 
-**Aditya Sawarkar**  
-Data Scientist | AI Engineer  
-Skills: Python, Machine Learning, Deep Learning, NLP, Power BI, SQL  
+Drone-based traffic analytics
 
----
+Traffic congestion heatmaps
+
+Cloud deployment (AWS/GCP/Azure)
+
+Database integration (Postgres/MongoDB)
+
+🏁 11. Conclusion
+
+The Smart City AI System successfully integrates Machine Learning, Deep Learning, Computer Vision, and Geospatial Intelligence into one unified dashboard.
+It demonstrates:
+
+Strong model engineering
+
+Real-time API-driven architecture
+
+Advanced routing algorithms
+
+Industry-grade Smart City simulation
+
+This project proves the ability to develop, integrate, and deploy multi-modal AI systems.
+
+👤 12. Author
+
+Aditya Sawarkar
+Data Scientist | AI Engineer
+Skills: Python, Machine Learning, Deep Learning, NLP, Power BI, SQL, Transformers, YOLO

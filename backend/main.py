@@ -8,7 +8,7 @@ app = FastAPI(title="Smart City AI Backend")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],   # allow all (dev mode)
+    allow_origins=["*"],   
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

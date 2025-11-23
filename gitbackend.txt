@@ -1,0 +1,122 @@
+
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ source /C/smart_city_ai/env/Scripts/activate
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git --version
+git version 2.51.2.windows.1
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git remote remove origin
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git remote add origin https://github.com/adityasawarkar12/smart-city-ai-system.git
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ 
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git add .
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ 
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git commit -m "Initial clean upload"
+On branch main
+nothing to commit, working tree clean
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git push -u origin main
+remote: Permission to adityasawarkar12/smart-city-ai-system.git denied to Adityasawarkar1204.
+fatal: unable to access 'https://github.com/adityasawarkar12/smart-city-ai-system.git/': The requested URL returned error: 403
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git push -u origin main
+remote: Permission to adityasawarkar12/smart-city-ai-system.git denied to Adityasawarkar1204.
+fatal: unable to access 'https://github.com/adityasawarkar12/smart-city-ai-system.git/': The requested URL returned error: 403
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git push -u origin main
+fatal: Response status code does not indicate success: 401 (Unauthorized).
+Enumerating objects: 48, done.
+Counting objects: 100% (48/48), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (46/46), done.
+Writing objects: 100% (48/48), 64.28 MiB | 46.58 MiB/s, done.
+Total 48 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Enumerating objects: 48, done.
+Counting objects: 100% (48/48), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (46/46), done.
+Writing objects: 100% (48/48), 64.28 MiB | 46.58 MiB/s, done.
+Total 48 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Compressing objects: 100% (46/46), done.
+Writing objects: 100% (48/48), 64.28 MiB | 46.58 MiB/s, done.
+Total 48 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Total 48 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+To https://github.com/adityasawarkar12/smart-city-ai-system.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git add README.md
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ 
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git commit -m "Updated README with latest changes"
+[main b44d136] Updated README with latest changes
+ 1 file changed, 6 insertions(+), 3 deletions(-)
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env) 
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 552 bytes | 552.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/adityasawarkar12/smart-city-ai-system.git
+   b5f02e8..b44d136  main -> main
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+(env)
+user@DESKTOP-CQJV25D MINGW64 /c/smart_city_ai (main)
+$
+
+
+
