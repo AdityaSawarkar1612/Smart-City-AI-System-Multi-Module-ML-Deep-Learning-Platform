@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Smart City AI – Unified Intelligent City Management System
 
 Smart City AI is a unified end-to-end intelligent city management platform combining:
@@ -223,3 +224,6 @@ Smart resource allocation (emergency services)
 Aditya Sawarkar
 Data Scientist | AI Engineer
 Skills: Python, SQL, ML, DL, NLP, LLMs, Transformers, YOLO, RAG
+=======
+# Smart-City-AI-System-Multi-Module-ML-Deep-Learning-Platform
+>>>>>>> 5ae74323b5b4d36f14792760b65fbc2cdfac07cd
